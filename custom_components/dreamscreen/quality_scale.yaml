@@ -6,7 +6,11 @@ rules:
   appropriate-polling:
     status: done
     comment: Push updates from the device; a 60 s poll only as a safety net.
-  brands: todo
+  brands:
+    status: done
+    comment: >-
+      Local brand images in custom_components/dreamscreen/brand/ (Home Assistant
+      2026.3+). For Home Assistant Core they would go to home-assistant/brands.
   common-modules: done
   config-flow-test-coverage: done
   config-flow: done

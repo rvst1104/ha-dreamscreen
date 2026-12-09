@@ -6,6 +6,10 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Brand images (icon and logo, light and dark) shown in Home Assistant 2026.3+.
+
 ## [0.2.2] - 2026-12-09
 
 ### Changed
