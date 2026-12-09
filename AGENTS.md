@@ -9,8 +9,8 @@ A Home Assistant custom integration for DreamScreen devices (domain
 `dreamscreen`). All protocol work belongs in the library
 [rvst1104/aiodreamscreen](https://github.com/rvst1104/aiodreamscreen); this
 repository only maps it to Home Assistant. If you need a protocol change,
-open a pull request there first, release it, then bump the wheel URL in
-`manifest.json`.
+open a pull request there first, release it (it goes to PyPI automatically), then bump
+`aiodreamscreen==X.Y.Z` in `manifest.json` and `pyproject.toml`.
 
 Goal: meet the Home Assistant Integration Quality Scale up to Platinum, so the
 integration could later be offered publicly or to Home Assistant Core. Track

@@ -6,6 +6,13 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-09
+
+### Changed
+
+- The library aiodreamscreen is now installed from PyPI (`aiodreamscreen==0.2.1`)
+  instead of a GitHub release URL.
+
 ## [0.2.1] - 2026-12-09
 
 ### Changed

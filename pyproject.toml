@@ -1,13 +1,13 @@
 [project]
 name = "ha-dreamscreen"
-version = "0.2.0"
+version = "0.2.2"
 description = "DreamScreen integration for Home Assistant"
 requires-python = ">=3.14.2"
 dependencies = []
 
 [dependency-groups]
 dev = [
-  "aiodreamscreen @ git+https://github.com/rvst1104/aiodreamscreen@v0.2.0",
+  "aiodreamscreen==0.2.1",
   "mypy>=1.15",
   "pytest-homeassistant-custom-component>=0.13",
   "ruff>=0.11",

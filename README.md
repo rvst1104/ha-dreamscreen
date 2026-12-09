@@ -63,8 +63,8 @@ device changes its IP address, discovery updates it automatically.
 Copy `custom_components/dreamscreen` into your `config/custom_components`
 folder and restart Home Assistant.
 
-Home Assistant installs the library `aiodreamscreen` from its GitHub release
-on first start, so it needs internet access once.
+Home Assistant installs the library [`aiodreamscreen`](https://pypi.org/project/aiodreamscreen/)
+from PyPI on first start, so it needs internet access once.
 
 ## Setup
 
@@ -130,7 +130,7 @@ Migrating from the old integration? See [docs/migration.md](docs/migration.md).
   on the Home Assistant host, that the device is powered and in the same
   network, then try manual setup with its IP address.
 - **Command line check** from any PC in the same network:
-  `uvx --from git+https://github.com/rvst1104/aiodreamscreen aiodreamscreen discover`
+  `uvx aiodreamscreen discover`
 - **Debug logging:** integration page → *Enable debug logging*; every packet is
   logged by `aiodreamscreen`.
 - **Diagnostics:** device page → *Download diagnostics* contains the full

@@ -20,7 +20,7 @@
     "aiodreamscreen"
   ],
   "requirements": [
-    "aiodreamscreen@https://github.com/rvst1104/aiodreamscreen/releases/download/v0.2.0/aiodreamscreen-0.2.0-py3-none-any.whl"
+    "aiodreamscreen==0.2.1"
   ],
-  "version": "0.2.1"
+  "version": "0.2.2"
 }

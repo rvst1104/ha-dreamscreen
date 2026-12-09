@@ -11,8 +11,8 @@ rules:
   config-flow-test-coverage: done
   config-flow: done
   dependency-transparency:
-    status: todo
-    comment: aiodreamscreen is open source and built by CI, but not on PyPI yet.
+    status: done
+    comment: aiodreamscreen is MIT licensed, built and published to PyPI by GitHub Actions (trusted publishing).
   docs-actions:
     status: exempt
     comment: No custom actions.
