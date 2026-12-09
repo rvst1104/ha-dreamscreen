@@ -1,0 +1,64 @@
+[project]
+name = "ha-dreamscreen"
+version = "0.1.0"
+description = "DreamScreen integration for Home Assistant"
+requires-python = ">=3.14.2"
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "aiodreamscreen @ git+https://github.com/rvst1104/aiodreamscreen@v0.1.0",
+  "mypy>=1.15",
+  "pytest-homeassistant-custom-component>=0.13",
+  "ruff>=0.11",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+addopts = "--cov=custom_components.dreamscreen --cov-report=term-missing --cov-fail-under=95"
+
+[tool.coverage.run]
+source = ["custom_components"]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+  "COM812",
+  "CPY001",
+  "D203",
+  "D213",
+  "ISC001",
+  "TC001",
+  "TC002",
+  "TC003",
+  "PLR2004",
+  "ANN401",  # HA entity method signatures use **kwargs: Any
+  "RUF012",  # HA entities use class level _attr_ defaults
+  "ARG001",  # HA callback signatures
+  "ARG002",
+]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+known-first-party = ["custom_components", "homeassistant", "tests"]
+combine-as-imports = true
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D", "S101", "SLF001", "FBT", "INP001", "EM101", "SIM102", "TRY003", "PLC0415"]
+
+[tool.mypy]
+python_version = "3.14"
+strict = true
+files = ["custom_components"]
+plugins = ["pydantic.mypy"]
+disable_error_code = ["import-untyped"]
+implicit_reexport = true

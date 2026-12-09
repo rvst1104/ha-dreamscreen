@@ -1,0 +1,107 @@
+{
+  "entity": {
+    "light": {
+      "backlight": {
+        "default": "mdi:television-ambient-light",
+        "state_attributes": {
+          "effect": {
+            "default": "mdi:palette",
+            "state": {
+              "video": "mdi:movie-open",
+              "music": "mdi:music",
+              "fireside": "mdi:fireplace",
+              "ocean": "mdi:waves",
+              "rainbow": "mdi:looks",
+              "twinkle": "mdi:shimmer",
+              "enchanted_forest": "mdi:pine-tree",
+              "holiday": "mdi:pine-tree-variant",
+              "july_4th": "mdi:firework",
+              "pop": "mdi:party-popper",
+              "random_color": "mdi:dice-multiple"
+            }
+          }
+        }
+      }
+    },
+    "select": {
+      "mode": {
+        "default": "mdi:television-ambient-light",
+        "state": {
+          "sleep": "mdi:sleep",
+          "video": "mdi:movie-open",
+          "music": "mdi:music",
+          "ambient": "mdi:palette"
+        }
+      },
+      "ambient_scene": {
+        "default": "mdi:palette"
+      },
+      "music_mode_type": {
+        "default": "mdi:audio-input-stereo-minijack"
+      },
+      "hdmi_input": {
+        "default": "mdi:video-input-hdmi"
+      }
+    },
+    "switch": {
+      "hdr_tone_remapping": {
+        "default": "mdi:hdr"
+      },
+      "color_boost": {
+        "default": "mdi:palette-swatch-variant"
+      },
+      "letterboxing": {
+        "default": "mdi:aspect-ratio"
+      },
+      "pillarboxing": {
+        "default": "mdi:aspect-ratio"
+      },
+      "cec_power": {
+        "default": "mdi:power-plug"
+      },
+      "cec_switching": {
+        "default": "mdi:video-switch"
+      },
+      "cec_passthrough": {
+        "default": "mdi:swap-horizontal"
+      },
+      "usb_power": {
+        "default": "mdi:usb-port"
+      },
+      "indicator_light_auto_off": {
+        "default": "mdi:led-on",
+        "state": {
+          "on": "mdi:led-off"
+        }
+      },
+      "hpd": {
+        "default": "mdi:video-input-hdmi"
+      }
+    },
+    "number": {
+      "video_frame_delay": {
+        "default": "mdi:timer-sand"
+      },
+      "fade_rate": {
+        "default": "mdi:transition"
+      },
+      "minimum_luminosity": {
+        "default": "mdi:brightness-4"
+      },
+      "saturation_red": {
+        "default": "mdi:invert-colors"
+      },
+      "saturation_green": {
+        "default": "mdi:invert-colors"
+      },
+      "saturation_blue": {
+        "default": "mdi:invert-colors"
+      }
+    },
+    "binary_sensor": {
+      "hdmi_signal": {
+        "default": "mdi:video-input-hdmi"
+      }
+    }
+  }
+}

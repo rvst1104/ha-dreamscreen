@@ -1,0 +1,179 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "DreamScreen",
+        "description": "Im Netzwerk wurden DreamScreen-Geräte gefunden.",
+        "menu_options": {
+          "pick_device": "Gefundenes Gerät auswählen",
+          "manual": "Adresse manuell eingeben"
+        }
+      },
+      "pick_device": {
+        "title": "Gerät auswählen",
+        "data": {
+          "device": "Gerät"
+        }
+      },
+      "manual": {
+        "title": "Mit DreamScreen verbinden",
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "IP-Adresse oder Hostname des DreamScreen. Eine feste IP-Adresse (DHCP-Reservierung) wird empfohlen."
+        }
+      },
+      "discovery_confirm": {
+        "description": "Möchtest du {name} ({model}) unter {host} einrichten?"
+      },
+      "reconfigure": {
+        "title": "Adresse ändern",
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "Neue IP-Adresse oder neuer Hostname des DreamScreen."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Das Gerät antwortet nicht. Prüfe die Adresse und ob Home Assistant und der DreamScreen im selben Netzwerk sind."
+    },
+    "abort": {
+      "already_configured": "Gerät ist bereits eingerichtet",
+      "reconfigure_successful": "Die Adresse wurde geändert.",
+      "wrong_device": "Unter dieser Adresse antwortet ein anderer DreamScreen als der eingerichtete."
+    }
+  },
+  "entity": {
+    "light": {
+      "backlight": {
+        "state_attributes": {
+          "effect": {
+            "state": {
+              "video": "Video",
+              "music": "Musik",
+              "random_color": "Zufallsfarben",
+              "fireside": "Kaminfeuer",
+              "twinkle": "Funkeln",
+              "ocean": "Ozean",
+              "rainbow": "Regenbogen",
+              "july_4th": "4. Juli",
+              "holiday": "Feiertag",
+              "pop": "Pop",
+              "enchanted_forest": "Zauberwald"
+            }
+          }
+        }
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Modus",
+        "state": {
+          "sleep": "Schlafen",
+          "video": "Video",
+          "music": "Musik",
+          "ambient": "Ambient"
+        }
+      },
+      "ambient_scene": {
+        "name": "Ambient-Szene",
+        "state": {
+          "random_color": "Zufallsfarben",
+          "fireside": "Kaminfeuer",
+          "twinkle": "Funkeln",
+          "ocean": "Ozean",
+          "rainbow": "Regenbogen",
+          "july_4th": "4. Juli",
+          "holiday": "Feiertag",
+          "pop": "Pop",
+          "enchanted_forest": "Zauberwald"
+        }
+      },
+      "music_mode_type": {
+        "name": "Musikquelle",
+        "state": {
+          "audio_jack": "Audioeingang",
+          "hdmi": "HDMI"
+        }
+      },
+      "hdmi_input": {
+        "name": "HDMI-Eingang"
+      }
+    },
+    "switch": {
+      "hdr_tone_remapping": {
+        "name": "HDR-Tonwertanpassung"
+      },
+      "color_boost": {
+        "name": "Farbverstärkung"
+      },
+      "letterboxing": {
+        "name": "Letterbox-Erkennung"
+      },
+      "pillarboxing": {
+        "name": "Pillarbox-Erkennung"
+      },
+      "cec_power": {
+        "name": "CEC-Einschaltsteuerung"
+      },
+      "cec_switching": {
+        "name": "CEC-Eingangsumschaltung"
+      },
+      "cec_passthrough": {
+        "name": "CEC-Durchleitung"
+      },
+      "usb_power": {
+        "name": "USB-Stromversorgung"
+      },
+      "indicator_light_auto_off": {
+        "name": "Statusleuchte automatisch aus"
+      },
+      "hpd": {
+        "name": "HDMI-Hot-Plug-Erkennung"
+      }
+    },
+    "number": {
+      "video_frame_delay": {
+        "name": "Bildverzögerung"
+      },
+      "fade_rate": {
+        "name": "Überblendgeschwindigkeit"
+      },
+      "minimum_luminosity": {
+        "name": "Mindesthelligkeit"
+      },
+      "saturation_red": {
+        "name": "Sättigung Rot"
+      },
+      "saturation_green": {
+        "name": "Sättigung Grün"
+      },
+      "saturation_blue": {
+        "name": "Sättigung Blau"
+      }
+    },
+    "binary_sensor": {
+      "hdmi_signal": {
+        "name": "HDMI {number} Signal"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "Der DreamScreen unter {host} ist nicht erreichbar."
+    },
+    "command_failed": {
+      "message": "Der DreamScreen-Befehl ist fehlgeschlagen: {error}"
+    },
+    "invalid_value": {
+      "message": "Ungültiger Wert: {error}"
+    },
+    "port_in_use": {
+      "message": "UDP-Port 8888, den DreamScreen braucht, lässt sich nicht öffnen: {error}"
+    }
+  }
+}
