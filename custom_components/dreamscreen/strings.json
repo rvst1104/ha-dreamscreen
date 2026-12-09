@@ -93,23 +93,38 @@
           "enchanted_forest": "Enchanted forest"
         }
       },
-      "music_mode_type": {
-        "name": "Music source",
-        "state": {
-          "audio_jack": "Audio jack",
-          "hdmi": "HDMI"
-        }
-      },
       "hdmi_input": {
         "name": "HDMI input"
+      },
+      "music_visualizer": {
+        "name": "Music visualizer",
+        "state": {
+          "visualizer_1": "Style 1",
+          "visualizer_2": "Style 2",
+          "visualizer_3": "Style 3",
+          "visualizer_4": "Style 4"
+        }
+      },
+      "music_source": {
+        "name": "Music source",
+        "state": {
+          "hdmi": "HDMI audio",
+          "audio_jack": "Audio jack"
+        }
+      },
+      "color_boost": {
+        "name": "Color boost",
+        "state": {
+          "off": "Off",
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
       }
     },
     "switch": {
       "hdr_tone_remapping": {
         "name": "HDR tone remapping"
-      },
-      "color_boost": {
-        "name": "Color boost"
       },
       "letterboxing": {
         "name": "Letterbox detection"

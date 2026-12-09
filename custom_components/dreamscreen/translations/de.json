@@ -93,23 +93,38 @@
           "enchanted_forest": "Zauberwald"
         }
       },
-      "music_mode_type": {
-        "name": "Musikquelle",
-        "state": {
-          "audio_jack": "Audioeingang",
-          "hdmi": "HDMI"
-        }
-      },
       "hdmi_input": {
         "name": "HDMI-Eingang"
+      },
+      "music_visualizer": {
+        "name": "Musik-Visualizer",
+        "state": {
+          "visualizer_1": "Stil 1",
+          "visualizer_2": "Stil 2",
+          "visualizer_3": "Stil 3",
+          "visualizer_4": "Stil 4"
+        }
+      },
+      "music_source": {
+        "name": "Musikquelle",
+        "state": {
+          "hdmi": "HDMI-Audio",
+          "audio_jack": "Audioeingang"
+        }
+      },
+      "color_boost": {
+        "name": "Farbverstärkung",
+        "state": {
+          "off": "Aus",
+          "low": "Niedrig",
+          "medium": "Mittel",
+          "high": "Hoch"
+        }
       }
     },
     "switch": {
       "hdr_tone_remapping": {
         "name": "HDR-Tonwertanpassung"
-      },
-      "color_boost": {
-        "name": "Farbverstärkung"
       },
       "letterboxing": {
         "name": "Letterbox-Erkennung"

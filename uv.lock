@@ -36,8 +36,8 @@ wheels = [
 
 [[package]]
 name = "aiodreamscreen"
-version = "0.1.0"
-source = { git = "https://github.com/rvst1104/aiodreamscreen?rev=v0.1.0#ce38250f448328a88d01d7e617596f7111cc22f0" }
+version = "0.2.0"
+source = { git = "https://github.com/rvst1104/aiodreamscreen?rev=v0.2.0#bf8d583aeb9e7d5bfa5501b3f466f3d7720309ff" }
 
 [[package]]
 name = "aiogithubapi"
@@ -1200,7 +1200,7 @@ wheels = [
 
 [[package]]
 name = "ha-dreamscreen"
-version = "0.1.0"
+version = "0.2.0"
 source = { virtual = "." }
 
 [package.dev-dependencies]
@@ -1215,7 +1215,7 @@ dev = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "aiodreamscreen", git = "https://github.com/rvst1104/aiodreamscreen?rev=v0.1.0" },
+    { name = "aiodreamscreen", git = "https://github.com/rvst1104/aiodreamscreen?rev=v0.2.0" },
     { name = "mypy", specifier = ">=1.15" },
     { name = "pytest-homeassistant-custom-component", specifier = ">=0.13" },
     { name = "ruff", specifier = ">=0.11" },

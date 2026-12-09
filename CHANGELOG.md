@@ -6,6 +6,25 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-09
+
+Tested on a real DreamScreen 4K.
+
+### Changed
+
+- The select formerly called *Music source* showed the music visualizer
+  style; it is now **Music visualizer** (styles 1-4). A new **Music source**
+  select switches between HDMI audio and the audio jack.
+- **Color boost** is now a select with the four levels of the device
+  (off, low, medium, high) instead of a switch.
+- Requires aiodreamscreen 0.2.0.
+
+### Upgrade note
+
+The old `select.<name>_music_source` (key `music_mode_type`) and
+`switch.<name>_color_boost` entities are no longer provided. Delete them
+under Settings → Entities if they remain as unavailable.
+
 ## [0.1.0] - 2026-12-09
 
 ### Added

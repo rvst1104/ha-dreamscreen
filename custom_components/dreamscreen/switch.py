@@ -35,12 +35,6 @@ SWITCHES: tuple[DreamScreenSwitchDescription, ...] = (
         value_fn=lambda s: s.hdr_tone_remapping,
     ),
     DreamScreenSwitchDescription(
-        key="color_boost",
-        translation_key="color_boost",
-        toggle=Toggle.COLOR_BOOST,
-        value_fn=lambda s: s.color_boost,
-    ),
-    DreamScreenSwitchDescription(
         key="letterboxing",
         translation_key="letterboxing",
         toggle=Toggle.LETTERBOXING,

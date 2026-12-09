@@ -37,7 +37,7 @@ def make_4k_payload(*, name: str = "Wohnzimmer", mode: int = 1) -> bytes:
     data[129] = 0b011
     data[130:132] = bytes((1, 6))
     data[132:134] = bytes((5, 6))
-    data[134] = 1
+    data[134] = 2  # color boost medium, as on a real 4K
     data[135] = 1
     data[139] = 1
     return bytes(data) + bytes((ProductId.DREAMSCREEN_4K,))

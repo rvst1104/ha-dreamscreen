@@ -36,19 +36,28 @@
       "ambient_scene": {
         "default": "mdi:palette"
       },
-      "music_mode_type": {
-        "default": "mdi:audio-input-stereo-minijack"
-      },
       "hdmi_input": {
         "default": "mdi:video-input-hdmi"
+      },
+      "music_visualizer": {
+        "default": "mdi:waveform"
+      },
+      "music_source": {
+        "default": "mdi:audio-input-stereo-minijack",
+        "state": {
+          "hdmi": "mdi:video-input-hdmi"
+        }
+      },
+      "color_boost": {
+        "default": "mdi:palette-swatch-variant",
+        "state": {
+          "off": "mdi:palette-swatch-outline"
+        }
       }
     },
     "switch": {
       "hdr_tone_remapping": {
         "default": "mdi:hdr"
-      },
-      "color_boost": {
-        "default": "mdi:palette-swatch-variant"
       },
       "letterboxing": {
         "default": "mdi:aspect-ratio"

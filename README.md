@@ -22,8 +22,8 @@ Protocol code lives in the separate library
 | Select **Mode** | Sleep, Video, Music, Ambient |
 | Select **HDMI input** | Options carry the input names set in the DreamScreen app |
 | Select **Ambient scene** | Random color, Fireside, Twinkle, Ocean, Rainbow, July 4th, Holiday, Pop, Enchanted forest |
-| Select **Music source** | Audio jack or HDMI |
-| Switches (configuration) | HDR tone remapping, color boost, letterbox and pillarbox detection, CEC power control, CEC input switching, CEC passthrough, USB power, indicator light auto off, HDMI hot plug detection (disabled by default) |
+| Selects (configuration) | Music visualizer (4 styles), music source (HDMI audio or audio jack), color boost (off/low/medium/high) |
+| Switches (configuration) | HDR tone remapping, letterbox and pillarbox detection, CEC power control, CEC input switching, CEC passthrough, USB power, indicator light auto off, HDMI hot plug detection (disabled by default) |
 | Numbers (configuration) | Video frame delay, fade rate, minimum luminosity, saturation red/green/blue (disabled by default) |
 | Binary sensors (diagnostic) | Signal present on HDMI 1, 2 and 3 |
 | Button | Restart |

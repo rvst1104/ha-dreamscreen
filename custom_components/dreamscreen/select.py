@@ -7,11 +7,13 @@ from dataclasses import dataclass
 
 from aiodreamscreen import (
     AmbientScene,
+    ColorBoost,
     DreamScreenDevice,
     DreamScreenState,
     HdmiInput,
     Mode,
-    MusicModeType,
+    MusicSource,
+    MusicVisualizer,
 )
 
 from homeassistant.components.select import SelectEntity, SelectEntityDescription
@@ -25,7 +27,9 @@ from .entity import DreamScreenEntity, dreamscreen_command
 PARALLEL_UPDATES = 1
 
 
-def _options(enum: type[Mode | AmbientScene | MusicModeType]) -> list[str]:
+def _options(
+    enum: type[Mode | AmbientScene | MusicVisualizer | MusicSource | ColorBoost],
+) -> list[str]:
     return [member.name.lower() for member in enum]
 
 
@@ -53,12 +57,28 @@ SELECTS: tuple[DreamScreenSelectDescription, ...] = (
         select_fn=lambda d, v: d.async_set_ambient_scene(AmbientScene(v)),
     ),
     DreamScreenSelectDescription(
-        key="music_mode_type",
-        translation_key="music_mode_type",
+        key="music_visualizer",
+        translation_key="music_visualizer",
         entity_category=EntityCategory.CONFIG,
-        options=_options(MusicModeType),
-        value_fn=lambda s: s.music_mode_type,
-        select_fn=lambda d, v: d.async_set_music_mode_type(MusicModeType(v)),
+        options=_options(MusicVisualizer),
+        value_fn=lambda s: s.music_visualizer,
+        select_fn=lambda d, v: d.async_set_music_visualizer(MusicVisualizer(v)),
+    ),
+    DreamScreenSelectDescription(
+        key="music_source",
+        translation_key="music_source",
+        entity_category=EntityCategory.CONFIG,
+        options=_options(MusicSource),
+        value_fn=lambda s: s.music_source,
+        select_fn=lambda d, v: d.async_set_music_source(MusicSource(v)),
+    ),
+    DreamScreenSelectDescription(
+        key="color_boost",
+        translation_key="color_boost",
+        entity_category=EntityCategory.CONFIG,
+        options=_options(ColorBoost),
+        value_fn=lambda s: s.color_boost,
+        select_fn=lambda d, v: d.async_set_color_boost(ColorBoost(v)),
     ),
 )
 

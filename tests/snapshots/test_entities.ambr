@@ -172,6 +172,69 @@
     'state': 'july_4th',
   })
 # ---
+# name: test_snapshots[platforms1][select.wohnzimmer_color_boost-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': dict({
+      <SelectEntityCapabilityAttribute.OPTIONS: 'options'>: list([
+        'off',
+        'low',
+        'medium',
+        'high',
+      ]),
+    }),
+    'config_entry_id': <ANY>,
+    'config_subentry_id': <ANY>,
+    'device_class': None,
+    'device_id': <ANY>,
+    'disabled_by': None,
+    'domain': 'select',
+    'entity_category': <EntityCategory.CONFIG: 'config'>,
+    'entity_id': 'select.wohnzimmer_color_boost',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Color boost',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Color boost',
+    'platform': 'dreamscreen',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'color_boost',
+    'unique_id': '0A1B2C3D_color_boost',
+    'unit_of_measurement': None,
+  })
+# ---
+# name: test_snapshots[platforms1][select.wohnzimmer_color_boost-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Wohnzimmer Color boost',
+      <SelectEntityCapabilityAttribute.OPTIONS: 'options'>: list([
+        'off',
+        'low',
+        'medium',
+        'high',
+      ]),
+    }),
+    'context': <ANY>,
+    'entity_id': 'select.wohnzimmer_color_boost',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': 'medium',
+  })
+# ---
 # name: test_snapshots[platforms1][select.wohnzimmer_hdmi_input-entry]
   EntityRegistryEntrySnapshot({
     'aliases': list([
@@ -304,8 +367,8 @@
     'area_id': None,
     'capabilities': dict({
       <SelectEntityCapabilityAttribute.OPTIONS: 'options'>: list([
-        'audio_jack',
         'hdmi',
+        'audio_jack',
       ]),
     }),
     'config_entry_id': <ANY>,
@@ -333,8 +396,8 @@
     'previous_unique_id': None,
     'suggested_object_id': None,
     'supported_features': 0,
-    'translation_key': 'music_mode_type',
-    'unique_id': '0A1B2C3D_music_mode_type',
+    'translation_key': 'music_source',
+    'unique_id': '0A1B2C3D_music_source',
     'unit_of_measurement': None,
   })
 # ---
@@ -343,8 +406,8 @@
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Wohnzimmer Music source',
       <SelectEntityCapabilityAttribute.OPTIONS: 'options'>: list([
-        'audio_jack',
         'hdmi',
+        'audio_jack',
       ]),
     }),
     'context': <ANY>,
@@ -353,6 +416,69 @@
     'last_reported': <ANY>,
     'last_updated': <ANY>,
     'state': 'hdmi',
+  })
+# ---
+# name: test_snapshots[platforms1][select.wohnzimmer_music_visualizer-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': dict({
+      <SelectEntityCapabilityAttribute.OPTIONS: 'options'>: list([
+        'visualizer_1',
+        'visualizer_2',
+        'visualizer_3',
+        'visualizer_4',
+      ]),
+    }),
+    'config_entry_id': <ANY>,
+    'config_subentry_id': <ANY>,
+    'device_class': None,
+    'device_id': <ANY>,
+    'disabled_by': None,
+    'domain': 'select',
+    'entity_category': <EntityCategory.CONFIG: 'config'>,
+    'entity_id': 'select.wohnzimmer_music_visualizer',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Music visualizer',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Music visualizer',
+    'platform': 'dreamscreen',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'music_visualizer',
+    'unique_id': '0A1B2C3D_music_visualizer',
+    'unit_of_measurement': None,
+  })
+# ---
+# name: test_snapshots[platforms1][select.wohnzimmer_music_visualizer-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Wohnzimmer Music visualizer',
+      <SelectEntityCapabilityAttribute.OPTIONS: 'options'>: list([
+        'visualizer_1',
+        'visualizer_2',
+        'visualizer_3',
+        'visualizer_4',
+      ]),
+    }),
+    'context': <ANY>,
+    'entity_id': 'select.wohnzimmer_music_visualizer',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': 'visualizer_2',
   })
 # ---
 # name: test_snapshots[platforms2][switch.wohnzimmer_cec_input_switching-entry]
@@ -499,56 +625,6 @@
     }),
     'context': <ANY>,
     'entity_id': 'switch.wohnzimmer_cec_power_control',
-    'last_changed': <ANY>,
-    'last_reported': <ANY>,
-    'last_updated': <ANY>,
-    'state': 'on',
-  })
-# ---
-# name: test_snapshots[platforms2][switch.wohnzimmer_color_boost-entry]
-  EntityRegistryEntrySnapshot({
-    'aliases': list([
-      None,
-    ]),
-    'area_id': None,
-    'capabilities': None,
-    'config_entry_id': <ANY>,
-    'config_subentry_id': <ANY>,
-    'device_class': None,
-    'device_id': <ANY>,
-    'disabled_by': None,
-    'domain': 'switch',
-    'entity_category': <EntityCategory.CONFIG: 'config'>,
-    'entity_id': 'switch.wohnzimmer_color_boost',
-    'has_entity_name': True,
-    'hidden_by': None,
-    'icon': None,
-    'id': <ANY>,
-    'labels': set({
-    }),
-    'name': None,
-    'object_id_base': 'Color boost',
-    'options': dict({
-    }),
-    'original_device_class': None,
-    'original_icon': None,
-    'original_name': 'Color boost',
-    'platform': 'dreamscreen',
-    'previous_unique_id': None,
-    'suggested_object_id': None,
-    'supported_features': 0,
-    'translation_key': 'color_boost',
-    'unique_id': '0A1B2C3D_color_boost',
-    'unit_of_measurement': None,
-  })
-# ---
-# name: test_snapshots[platforms2][switch.wohnzimmer_color_boost-state]
-  StateSnapshot({
-    'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Wohnzimmer Color boost',
-    }),
-    'context': <ANY>,
-    'entity_id': 'switch.wohnzimmer_color_boost',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,

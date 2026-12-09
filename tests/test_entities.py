@@ -134,6 +134,9 @@ async def test_selects(hass: HomeAssistant, fake_transport: FakeTransport) -> No
     assert hass.states.get("select.wohnzimmer_mode").state == "video"
     assert hass.states.get("select.wohnzimmer_hdmi_input").state == "Apple TV"
     assert hass.states.get("select.wohnzimmer_ambient_scene").state == "july_4th"
+    assert hass.states.get("select.wohnzimmer_music_visualizer").state == "visualizer_2"
+    assert hass.states.get("select.wohnzimmer_music_source").state == "hdmi"
+    assert hass.states.get("select.wohnzimmer_color_boost").state == "medium"
 
     await _call(
         hass,
@@ -163,13 +166,29 @@ async def test_selects(hass: HomeAssistant, fake_transport: FakeTransport) -> No
         "select.wohnzimmer_music_source",
         **{ATTR_OPTION: "audio_jack"},
     )
+    await _call(
+        hass,
+        "select",
+        SERVICE_SELECT_OPTION,
+        "select.wohnzimmer_music_visualizer",
+        **{ATTR_OPTION: "visualizer_4"},
+    )
+    await _call(
+        hass,
+        "select",
+        SERVICE_SELECT_OPTION,
+        "select.wohnzimmer_color_boost",
+        **{ATTR_OPTION: "high"},
+    )
     assert fake_transport.writes() == [
         (Command.MODE, b"\x03"),
         (Command.HDMI_INPUT, b"\x01"),
         (Command.AMBIENT_MODE_TYPE, b"\x01"),
         (Command.AMBIENT_SCENE, b"\x01"),
         (Command.MODE, b"\x03"),
-        (Command.MUSIC_MODE_TYPE, b"\x00"),
+        (Command.MUSIC_MODE_SOURCE, b"\x01"),
+        (Command.MUSIC_MODE_TYPE, b"\x03"),
+        (Command.COLOR_BOOST, b"\x03"),
     ]
     assert hass.states.get("select.wohnzimmer_hdmi_input").state == "VU+"
 
