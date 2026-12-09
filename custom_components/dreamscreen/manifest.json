@@ -1,16 +1,26 @@
 {
   "domain": "dreamscreen",
   "name": "DreamScreen",
-  "codeowners": ["@rvst1104"],
+  "categories": [
+    "lighting.led_strips_controllers",
+    "media_entertainment.tv_streaming"
+  ],
+  "codeowners": [
+    "@rvst1104"
+  ],
   "config_flow": true,
-  "dependencies": ["network"],
+  "dependencies": [
+    "network"
+  ],
   "documentation": "https://github.com/rvst1104/ha-dreamscreen",
   "integration_type": "device",
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/rvst1104/ha-dreamscreen/issues",
-  "loggers": ["aiodreamscreen"],
+  "loggers": [
+    "aiodreamscreen"
+  ],
   "requirements": [
-    "aiodreamscreen @ https://github.com/rvst1104/aiodreamscreen/releases/download/v0.1.0/aiodreamscreen-0.1.0-py3-none-any.whl"
+    "aiodreamscreen@https://github.com/rvst1104/aiodreamscreen/releases/download/v0.1.0/aiodreamscreen-0.1.0-py3-none-any.whl"
   ],
   "version": "0.1.0"
 }
