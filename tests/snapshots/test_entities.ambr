@@ -73,23 +73,13 @@
         'enchanted_forest',
       ]),
       <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Wohnzimmer',
-      <LightEntityStateAttribute.HS_COLOR: 'hs_color'>: tuple(
-        47.294,
-        33.333,
-      ),
-      <LightEntityStateAttribute.RGB_COLOR: 'rgb_color'>: tuple(
-        255,
-        237,
-        170,
-      ),
+      <LightEntityStateAttribute.HS_COLOR: 'hs_color'>: None,
+      <LightEntityStateAttribute.RGB_COLOR: 'rgb_color'>: None,
       <LightEntityCapabilityAttribute.SUPPORTED_COLOR_MODES: 'supported_color_modes'>: list([
         <ColorMode.RGB: 'rgb'>,
       ]),
       <EntityStateAttribute.SUPPORTED_FEATURES: 'supported_features'>: <LightEntityFeature: 4>,
-      <LightEntityStateAttribute.XY_COLOR: 'xy_color'>: tuple(
-        0.393,
-        0.397,
-      ),
+      <LightEntityStateAttribute.XY_COLOR: 'xy_color'>: None,
     }),
     'context': <ANY>,
     'entity_id': 'light.wohnzimmer',

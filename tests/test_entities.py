@@ -77,9 +77,11 @@ async def test_light_actions(
     await _call(hass, "light", SERVICE_TURN_ON, LIGHT)
     await _call(hass, "light", SERVICE_TURN_ON, LIGHT, **{ATTR_BRIGHTNESS: 128})
     await _call(hass, "light", SERVICE_TURN_ON, LIGHT, **{ATTR_EFFECT: "music"})
+    assert hass.states.get(LIGHT).attributes[ATTR_RGB_COLOR] is None  # music
     await _call(hass, "light", SERVICE_TURN_ON, LIGHT, **{ATTR_EFFECT: "ocean"})
     state = hass.states.get(LIGHT)
     assert state.attributes[ATTR_EFFECT] == "ocean"
+    assert state.attributes[ATTR_RGB_COLOR] is None
     await _call(hass, "light", SERVICE_TURN_ON, LIGHT, **{ATTR_RGB_COLOR: (1, 2, 3)})
     state = hass.states.get(LIGHT)
     assert state.attributes[ATTR_EFFECT] is None

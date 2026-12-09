@@ -6,9 +6,16 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-09
+
 ### Added
 
 - Brand images (icon and logo, light and dark) shown in Home Assistant 2026.3+.
+
+### Fixed
+
+- The light no longer shows the stored ambient color in video, music or scene
+  mode, where it made the light look lit in that color.
 
 ## [0.2.2] - 2026-12-09
 

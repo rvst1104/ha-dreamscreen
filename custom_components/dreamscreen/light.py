@@ -81,8 +81,19 @@ class DreamScreenLight(DreamScreenEntity, LightEntity):
 
     @property
     def rgb_color(self) -> tuple[int, int, int] | None:
-        """Return the ambient color."""
-        return self.coordinator.data.ambient_color
+        """Return the color only while ambient mode shows a solid color.
+
+        In video and music mode the LEDs follow the picture or the audio, so
+        reporting the stored ambient color would make the light look lit in
+        that color when it may be dark.
+        """
+        state = self.coordinator.data
+        if (
+            state.mode == Mode.AMBIENT
+            and state.ambient_mode_type != AmbientModeType.SCENE
+        ):
+            return state.ambient_color
+        return None
 
     @property
     def effect(self) -> str | None:
