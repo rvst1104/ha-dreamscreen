@@ -116,8 +116,6 @@ class DreamScreenLight(DreamScreenEntity, LightEntity):
     async def async_turn_on(self, **kwargs: Any) -> None:
         """Turn on, optionally with brightness, color or effect."""
         device = self.coordinator.device
-        if ATTR_BRIGHTNESS in kwargs:
-            await device.async_set_brightness(_to_percent(kwargs[ATTR_BRIGHTNESS]))
         if (effect := kwargs.get(ATTR_EFFECT)) is not None:
             if effect in MODE_EFFECTS:
                 await device.async_set_mode(MODE_EFFECTS[effect])
@@ -127,6 +125,8 @@ class DreamScreenLight(DreamScreenEntity, LightEntity):
             await device.async_set_ambient_color(kwargs[ATTR_RGB_COLOR])
         elif not self.is_on:
             await device.async_set_mode(self._last_mode)
+        if ATTR_BRIGHTNESS in kwargs:
+            await device.async_set_brightness(_to_percent(kwargs[ATTR_BRIGHTNESS]))
 
     @dreamscreen_command
     async def async_turn_off(self, **kwargs: Any) -> None:

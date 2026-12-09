@@ -37,9 +37,11 @@ immediately, also when you use the DreamScreen remote or app. Changes made
 through Home Assistant show up at once. As a safety net the full state is
 read every 60 seconds.
 
-**Discovery:** Home Assistant searches the network after start and every 15
-minutes and offers new devices under *Settings → Devices & services*. If a
-device changes its IP address, discovery updates it automatically.
+**Discovery:** *Add integration → DreamScreen* searches the network and lists
+the devices it finds. Once one device is set up, Home Assistant also searches
+after every start and every 15 minutes, offers further devices under
+*Settings → Devices & services* and updates the address of a device whose IP
+changed.
 
 ## Supported devices
 

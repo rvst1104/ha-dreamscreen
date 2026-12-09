@@ -7,7 +7,7 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-  "aiodreamscreen==0.2.1",
+  "aiodreamscreen==0.2.2",
   "mypy>=1.15",
   "pytest-homeassistant-custom-component>=0.13",
   "ruff>=0.11",

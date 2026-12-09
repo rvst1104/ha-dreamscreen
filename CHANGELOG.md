@@ -6,6 +6,20 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-09
+
+### Fixed
+
+- Requires aiodreamscreen 0.2.2, which spaces commands to the device. On a
+  real 4K, switching from ambient to video (brightness and mode in one
+  action) left the LEDs on the ambient color while the device reported video.
+- The light sets the mode or effect first and the brightness after it.
+
+### Changed
+
+- README: discovery of the first device happens under *Add integration*;
+  background discovery runs once a device is set up.
+
 ## [0.2.3] - 2026-12-09
 
 ### Added
