@@ -78,13 +78,13 @@ async def test_unavailable_and_recovery(
     freezer: FrozenDateTimeFactory,
 ) -> None:
     fake_transport.online = False
-    freezer.tick(timedelta(seconds=31))
+    freezer.tick(timedelta(seconds=61))
     async_fire_time_changed(hass)
     await hass.async_block_till_done()
     assert hass.states.get(LIGHT).state == STATE_UNAVAILABLE
 
     fake_transport.online = True
-    freezer.tick(timedelta(seconds=31))
+    freezer.tick(timedelta(seconds=61))
     async_fire_time_changed(hass)
     await hass.async_block_till_done()
     assert hass.states.get(LIGHT).state == STATE_ON

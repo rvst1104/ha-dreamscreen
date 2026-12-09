@@ -14,7 +14,7 @@
   ],
   "documentation": "https://github.com/rvst1104/ha-dreamscreen",
   "integration_type": "device",
-  "iot_class": "local_polling",
+  "iot_class": "local_push",
   "issue_tracker": "https://github.com/rvst1104/ha-dreamscreen/issues",
   "loggers": [
     "aiodreamscreen"
@@ -22,5 +22,5 @@
   "requirements": [
     "aiodreamscreen@https://github.com/rvst1104/aiodreamscreen/releases/download/v0.2.0/aiodreamscreen-0.2.0-py3-none-any.whl"
   ],
-  "version": "0.2.0"
+  "version": "0.2.1"
 }

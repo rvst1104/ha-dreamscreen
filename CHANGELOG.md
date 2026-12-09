@@ -6,6 +6,14 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-09
+
+### Changed
+
+- Push updates: a real 4K reports changes (remote, app, HDMI signal) on its
+  own, so the integration is now `local_push` and polls only every 60 s as a
+  safety net (was 30 s).
+
 ## [0.2.0] - 2026-12-09
 
 Tested on a real DreamScreen 4K.

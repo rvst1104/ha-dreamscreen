@@ -3,7 +3,9 @@ rules:
   action-setup:
     status: exempt
     comment: The integration registers no custom actions; everything is an entity.
-  appropriate-polling: done
+  appropriate-polling:
+    status: done
+    comment: Push updates from the device; a 60 s poll only as a safety net.
   brands: todo
   common-modules: done
   config-flow-test-coverage: done

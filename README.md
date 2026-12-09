@@ -31,9 +31,11 @@ Protocol code lives in the separate library
 Only entities the device actually reports are created, so a SideKick gets the
 light, mode and scene, but no HDMI entities.
 
-**Data updates:** the state is read every 30 seconds. Changes made through
-Home Assistant show up immediately. Write packets the device or the official
-app send to the network are applied as soon as they arrive.
+**Data updates:** the device reports changes on its own (mode, HDMI input,
+HDMI signal and more, verified on a 4K), so Home Assistant shows them
+immediately, also when you use the DreamScreen remote or app. Changes made
+through Home Assistant show up at once. As a safety net the full state is
+read every 60 seconds.
 
 **Discovery:** Home Assistant searches the network after start and every 15
 minutes and offers new devices under *Settings → Devices & services*. If a

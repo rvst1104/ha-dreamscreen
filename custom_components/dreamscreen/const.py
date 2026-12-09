@@ -20,7 +20,8 @@ CONF_MODEL: Final = "model"
 
 MANUFACTURER: Final = "DreamScreen"
 
-UPDATE_INTERVAL: Final = timedelta(seconds=30)
+# The device pushes changes; polling only catches anything missed.
+UPDATE_INTERVAL: Final = timedelta(seconds=60)
 DISCOVERY_INTERVAL: Final = timedelta(minutes=15)
 DISCOVERY_TIMEOUT: Final = 2.0
 REQUEST_TIMEOUT: Final = 2.0
