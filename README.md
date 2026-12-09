@@ -120,6 +120,9 @@ Migrating from the old integration? See [docs/migration.md](docs/migration.md).
   integration remembers what it set last. After a restart the light shows no
   effect while a scene that was started elsewhere is running.
 - The HDMI input only switches if that input carries a signal (device behaviour).
+- In video mode the device does not report whether the LEDs are lit. A source
+  in standby that still sends a black picture keeps the light "on". Let an
+  automation put the DreamScreen to sleep when the source or TV turns off.
 - Some details are taken from the community protocol document and still need
   confirmation on real hardware, see
   [aiodreamscreen/docs/verification.md](https://github.com/rvst1104/aiodreamscreen/blob/main/docs/verification.md).
